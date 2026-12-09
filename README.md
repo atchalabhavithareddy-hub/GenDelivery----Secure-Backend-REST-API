@@ -1,2 +1,2 @@
 # GenDelivery----Secure-Backend-REST-API
- Built 15+ RESTful APIs with Spring Boot and Spring Data JPA, implementing full CRUD operations across 5+ core entities backed by a MySQL database. • Validated authentication and authorization flows with 20+ Postman test cases across all endpoints, catching access-control edge cases early.
+A robust REST API backend for a full-stack food delivery platform, built with Spring Boot, MySQL, and strict MVC architecture.
