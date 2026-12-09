@@ -7,11 +7,11 @@
 <relativePath/>
 <!--  lookup parent from repository  -->
 </parent>
-<groupId>com.omni.www</groupId>
-<artifactId>OmniDelivery</artifactId>
+<groupId>com.gen.www</groupId>
+<artifactId>GenDelivery</artifactId>
 <version>0.0.1-SNAPSHOT</version>
-<name>OmniDelivery</name>
-<description>OmniDelivery</description>
+<name>GenDelivery</name>
+<description>GenDelivery</description>
 <url/>
 <licenses>
 <license/>
